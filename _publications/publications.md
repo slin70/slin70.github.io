@@ -38,6 +38,8 @@ author_profile: true
 
 
 ## Continual Learning
+* Z. Wang, W. Yu, Z. Wang, L. Yang, and **S. Lin**. "CARGO: Carrying Curvature Across Tasks for Continual Pruning of Large Language Models", **ICLR**, 2027.
+* H. Li, Z. Wang, M. Funk, **S. Lin**, and A. Saeed, "Decoupled in Time, Aligned in Space: Geometric Alignment for Temporally Heterogeneous Federated Continual Learning", **ICLR**, 2027.
 * J. Deng, D. Sow, **S. Lin**, and Y. Liang, "Theory on Attention Dynamics for Out-of-Distribution In-Context Learning", **NeurIPS**, 2026.
 * Y. Wu, Z. Wang, and **S. Lin**, "From Generic to Dedicated: A Novel Optimizer for Online Continual Learning", **NeurIPS**, 2026.
 * W. Chad, and **S. Lin**, "Rethinking Continual Anomaly Detection on the Edge: Benchmarking Under Realistic Industrial Conditions", **ECCV**, 2026.

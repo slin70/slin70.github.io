@@ -6,7 +6,7 @@ author_profile: true
 ---
 ## Conference Services:
 
-* Area Chair of ICLR, CVPR, ECCV 2026
+* Area Chair of ICLR, CVPR, ECCV, ICML, ICLR, NeurIPS
 * PC member of MobiHoc 2025, 2026 and ITW 2025
 * PC member of NPC 2024
 * PC member of INFOCOM 2025, 2026
@@ -17,6 +17,7 @@ author_profile: true
 ## Journal Editorship:
 
 * Guest editor of IEEE/ACM Transactions on Networking Special Issue on AI and Networking
+* Guest editor of IEEE Journal on Selected Areas in Information Theory
 
 ## Journal Reviewer:
 

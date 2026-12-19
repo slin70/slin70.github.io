@@ -18,6 +18,12 @@ I am an assistant professor in the Computer Science Department at University of 
 
 News
 ======
+* *[2026.12]* Our paper "Decoupled in Time, Aligned in Space: Geometric Alignment for Temporally Heterogeneous Federated Continual Learning" has been accepted by **ICLR 2027**, which leverages neural collapse to handle temporal heterogeneity in federated continual learning.
+
+* *[2026.12]* Our paper "CARGO: Carrying Curvature Across Tasks for Continual Pruning of Large Language Models" has been accepted by **ICLR 2027**, which develops the first principled approach with weight reconstruction for continual pruning of LLMs.
+
+* *[2026.12]* I will serve as an Area Chair for ICML 2027 and ICCV 2027. 
+
 * *[2026.09]* Our paper "Dominant-Layer ZO: A Single Layer Dominates Zeroth-Order Fine-Tuning of LLMs" has been accepted by **NeurIPS 2026**, which discovers an interesting phenomenon for zeroth-order LLM finetuning where a single layer finetuning can get the job done.
 
 * *[2026.09]* Our paper "Specialists Hold, Generalists Discount: Asymmetric Equilibrium in LLM Routing Auctions" has been accepted by **NeurIPS 2026**, which provides the first systematic analysis of how LLM suppliers should price their services in LLM routing systems.
